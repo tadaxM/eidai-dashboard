@@ -1,10 +1,10 @@
 {
-    "run_at":  "2026-12-14 02:00",
-    "date":  "2026-12-14",
+    "run_at":  "2026-12-15 02:00",
+    "date":  "2026-12-15",
     "dl":  "OK（2/2件）",
     "generate":  "OK",
     "pages":  "OK",
-    "mail":  "SKIP（配信日外）",
+    "mail":  "OK",
     "line":  "OK",
     "all_ok":  true,
     "problems":  [
